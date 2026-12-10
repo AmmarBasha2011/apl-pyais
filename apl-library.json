@@ -3,7 +3,7 @@
  "package": "pyais",
  "version": "1.0.0",
  "title": "مكتبة pyais للغة APL",
- "description": "مكتبة pyais للغة APL. كلمات عربية للغة APL تلف حزمة pyais.",
+ "description": "فكّ رسائل تحديد السفن بأسماء عربية: الترميز والتدفّق والأنواع.",
  "entry": "pyais_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
